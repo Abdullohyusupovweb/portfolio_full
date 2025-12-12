@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html,body,#root{height:100%}
+.bg-neon-gradient{background:linear-gradient(180deg,rgba(14,20,37,0.6),rgba(3,7,18,0.9))}
+.card-glass{background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.01));border:1px solid rgba(124,58,237,.12);backdrop-filter:blur(6px)}
